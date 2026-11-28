@@ -10,7 +10,7 @@ and reference; you can ignore them. Requires Python 3 (tested with 3.12).
 
 Click below to watch the video overview! 👇
 
-[![Watch video overview](https://img.youtube.com/vi/0IZmdPA8zkA/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/0IZmdPA8zkA)
+[![Watch video overview](https://img.youtube.com/vi/0IZmdPA8zkA/0.jpg)](https://www.youtube.com/watch?v=0IZmdPA8zkA)
 
 
 ## Hardware
